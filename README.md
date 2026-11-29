@@ -31,49 +31,48 @@ Off-the-shelf black-box machine learning models fail in production because:
 
 ### 1. Unified Executive Risk Studio & Autonomous Threat Telemetry
 ![FinCipher AI Risk Studio Dashboard](docs/screenshots/01_risk_studio_overview.jpg)
-> 💡 **Recruiter One-Shot:** **Real-time multi-domain financial crime command center** monitoring universal payment volumes ($26.6K+ scanned), continuous anomaly risk score distributions, and autonomous fraud loss prevention ($319.03 protected with sub-millisecond edge decisions across Banking, Cybersecurity, and E-Commerce).
+> 💡 **Real-time multi-domain financial crime command center** monitoring universal payment volumes ($26.6K+ scanned), continuous anomaly risk score distributions, and autonomous fraud loss prevention ($319.03 protected with sub-millisecond edge decisions across Banking, Cybersecurity, and E-Commerce).
 
 ---
 
 ### 2. High-Throughput Batch Ingestion & Real-Time Decision Sensitivity
 ![Dataset Ingestion and Audit Registry](docs/screenshots/02_dataset_ingestion_audit_registry.jpg)
-> 💡 **Recruiter One-Shot:** **Ultra-low latency batch scoring engine** analyzing 300 multi-dimensional transactions in **69.57 ms** with interactive sensitivity threshold sliders (0.10 to 0.90) and granular explainability audit signals (`AI Model High Probability Alert`, `Suspicious Latent Variance`).
+> 💡  **Ultra-low latency batch scoring engine** analyzing 300 multi-dimensional transactions in **69.57 ms** with interactive sensitivity threshold sliders (0.10 to 0.90) and granular explainability audit signals (`AI Model High Probability Alert`, `Suspicious Latent Variance`).
 
 ---
 
 ### 3. Visual Threat Insights & Forensic Analytics Studio
 ![Visual Threat Insights and Velocity Curves](docs/screenshots/03_forensic_analytics_velocity.jpg)
-> 💡 **Recruiter One-Shot:** **Production-grade financial forensics dashboard** profiling **$1.42M+ in fraud losses averted**, a strict **0.24 ms Edge SLA**, **99.2% false positive reduction**, and 24-hour diurnal vs. nocturnal automated bot velocity curves to optimize authorization friction (94.2% seamless approvals vs. 4.6% step-up 2FA).
+> 💡  **Production-grade financial forensics dashboard** profiling **$1.42M+ in fraud losses averted**, a strict **0.24 ms Edge SLA**, **99.2% false positive reduction**, and 24-hour diurnal vs. nocturnal automated bot velocity curves to optimize authorization friction (94.2% seamless approvals vs. 4.6% step-up 2FA).
 
 ---
 
 ### 4. Multi-Vector Attack Radar & Autonomous Policy Enforcement
 ![Threat Radar and Autonomous Action Matrix](docs/screenshots/04_threat_radar_xai_inspector.jpg)
-> 💡 **Recruiter One-Shot:** **Automated threat mitigation matrix** cross-correlating attack vectors (Account Takeovers, Promo Farming, BIN Cycling) against geographic threat origin corridors (Tor, Bulletproof VPNs, OFAC lists), executing autonomous inline actions (`HARD BLOCK + SAR FILED`, `HOST ISOLATED`, `2FA STEP-UP CHALLENGE`) with one-click Explainable AI (XAI) drilldowns.
+> 💡 **Automated threat mitigation matrix** cross-correlating attack vectors (Account Takeovers, Promo Farming, BIN Cycling) against geographic threat origin corridors (Tor, Bulletproof VPNs, OFAC lists), executing autonomous inline actions (`HARD BLOCK + SAR FILED`, `HOST ISOLATED`, `2FA STEP-UP CHALLENGE`) with one-click Explainable AI (XAI) drilldowns.
 
 ---
 
 ### 5. Multi-Domain Live Streaming Pipeline & Adaptive Ring Buffer
 ![Multi-Domain Live Streaming Pipeline](docs/screenshots/05_streaming_ingestion_pipeline.jpg)
-> 💡 **Recruiter One-Shot:** **Dynamic streaming pipeline supporting up to 5,000 TPS** with automated shock injection, ring buffer backpressure protection (97% health, 0 packet drops), LinUCB contextual bandit active feedback, and verified sub-2ms edge inference SLAs.
+> 💡 **Dynamic streaming pipeline supporting up to 5,000 TPS** with automated shock injection, ring buffer backpressure protection (97% health, 0 packet drops), LinUCB contextual bandit active feedback, and verified sub-2ms edge inference SLAs.
 
 ---
 
 ### 6. Automated MLOps Concept Drift Detection & WGAN-GP Self-Healing
 ![Concept Drift Simulation and WGAN-GP Recalibration](docs/screenshots/06_concept_drift_wgan_recalibration.jpg)
-> 💡 **Recruiter One-Shot:** **Continuous production model governance** detecting severe concept drift via Population Stability Index ($PSI = 3.095$ vs $0.10$ threshold), isolating drifted feature deciles (Amount, V4, V14), and auto-triggering Wasserstein GAN (WGAN-GP) synthetic recalibration to prevent model decay without manual retraining.
+> 💡 **Continuous production model governance** detecting severe concept drift via Population Stability Index ($PSI = 3.095$ vs $0.10$ threshold), isolating drifted feature deciles (Amount, V4, V14), and auto-triggering Wasserstein GAN (WGAN-GP) synthetic recalibration to prevent model decay without manual retraining.
 
 ---
 
 ### 7. Zero-Trust Financial Crime Domain & Cryptographic Merkle Audit
 ![Zero-Trust Banking Architecture and Merkle Ledger](docs/screenshots/07_zero_trust_domain_architecture.jpg)
-> 💡 **Recruiter One-Shot:** **Regulatory-compliant FinCEN BSA & OFAC sanctions enforcement engine** pairing real-time threat intelligence sync (29 live IoCs) with a tamper-evident SHA-256 Merkle audit ledger and instant cryptographic decision receipts ($0.22 ms$ pipeline latency).
+> 💡  **Regulatory-compliant FinCEN BSA & OFAC sanctions enforcement engine** pairing real-time threat intelligence sync (29 live IoCs) with a tamper-evident SHA-256 Merkle audit ledger and instant cryptographic decision receipts ($0.22 ms$ pipeline latency).
 
 ---
 
 ## 🎯 Key Engineering Decisions & Architectural Trade-offs
 
-*This section provides hiring managers and technical recruiters with insight into the system design rationale and trade-offs made during development:*
 
 ### 1. Two-Phase Critical Path Decoupling (Synchronous vs. Asynchronous)
 * **Problem:** Running deep multi-hop graph traversal, distributed ledger hashing, and concept drift analysis synchronously inside an incoming HTTP payment request causes P99 tail latency to exceed 120ms, violating payment network SLAs.
