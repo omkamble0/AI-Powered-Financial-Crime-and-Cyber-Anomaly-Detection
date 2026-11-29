@@ -25,7 +25,7 @@ Off-the-shelf black-box machine learning models fail in production because:
 
 ---
 
-## 📸 Platform Visual Walkthrough & Recruiter One-Shot Summary
+## 📸 Platform Visual Walkthrough & Summary
 
 *Designed for technical recruiters, engineering leaders, and hiring managers: a one-line executive takeaway for every core operational interface:*
 
